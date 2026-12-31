@@ -5,6 +5,6 @@
   "author": "Alpha Chen <alpha@kejadlen.dev>",
   "license": "MIT",
   "devDependencies": {
-    "prettier": "^2.7.1"
+    "prettier": "^3.0.0"
   }
 }
